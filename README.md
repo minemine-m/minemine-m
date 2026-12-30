@@ -13,6 +13,19 @@
 
 ---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&theme=shadow_green" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&theme=shadow_green" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=minemine-m&background=0D1117&ring=00C796&fire=00C796&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C796&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+</p>
+
+---
+
 ### 🛠 我在做什么
 
 - 🗺 **地图渲染与可视化**：WebGL 地图渲染、矢量切片、三维地形与空间数据可视化。
