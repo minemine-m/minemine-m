@@ -13,19 +13,11 @@
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats-wqbs.vercel.app/api?username=minemine-m&show_icons=true&theme=shadow_green)
-
-![Top Langs](https://github-readme-stats-wqbs.vercel.app/api/top-langs/?username=minemine-m&layout=compact&theme=shadow_green)
-
----
-
 ### 🛠 我在做什么
 
 - 🗺 **地图渲染与可视化**：WebGL 地图渲染、矢量切片、三维地形与空间数据可视化。
 - 🧩 **组件与工程化**：封装可复用的地图与前端组件，关注性能与交互体验。
-- 🤖 **效率工具**：用 AI 辅助编码，编写自动化脚本减少重复劳动（比如 FreeWim 里的流程自动化）。
+- 🤖 **效率工具**：用 AI 辅助编码，编写自动化脚本减少重复劳动（比如 [FreeWim](https://github.com/minemine-m/FreeWim) 里的流程自动化）。
 
 ---
 
