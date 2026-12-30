@@ -16,12 +16,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&theme=shadow_green" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&theme=shadow_green" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=minemine-m&background=0D1117&ring=00C796&fire=00C796&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C796&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=minemine-m&background=00000000&ring=58E890&fire=58E890&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58E890&sideLabels=C9D1D9&dates=8B949E&border=30363D" alt="GitHub Streak" />
 </p>
 
 ---
