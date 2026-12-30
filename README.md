@@ -16,12 +16,21 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ten-chi.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" />
+    <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api?username=minemine-m&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=059669&text_color=24292F&icon_color=059669&border_color=D0D7DE" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ten-chi.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&bg_color=00000000&title_color=58E890&text_color=C9D1D9&icon_color=58E890&border_color=30363D" />
+    <img height="170" src="https://github-readme-stats-ten-chi.vercel.app/api/top-langs/?username=minemine-m&layout=compact&langs_count=8&bg_color=00000000&title_color=059669&text_color=24292F&icon_color=059669&border_color=D0D7DE" alt="Top Languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=minemine-m&background=00000000&ring=58E890&fire=58E890&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58E890&sideLabels=C9D1D9&dates=8B949E&border=30363D" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=minemine-m&background=00000000&ring=58E890&fire=58E890&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58E890&sideLabels=C9D1D9&dates=8B949E&border=30363D" />
+    <img height="170" src="https://streak-stats.demolab.com/?user=minemine-m&background=00000000&ring=059669&fire=059669&currStreakNum=24292F&sideNums=24292F&currStreakLabel=059669&sideLabels=24292F&dates=57606A&border=D0D7DE" alt="GitHub Streak" />
+  </picture>
 </p>
 
 ---
